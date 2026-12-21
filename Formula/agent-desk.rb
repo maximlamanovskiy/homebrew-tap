@@ -1,30 +1,30 @@
 class AgentDesk < Formula
   desc "Local dashboard for Codex sessions, questions and assignments"
   homepage "https://github.com/maximlamanovskiy/agent-desk"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/maximlamanovskiy/agent-desk/releases/download/v#{version}/agent-desk-v#{version}-darwin-arm64.tar.gz"
-      sha256 "588473d3b2d196d1e388d22478c3ed056b6584e6a52a50c42b1eee062a204ac5"
+      sha256 "38234258695f73b727d5b812e72a93fafeed827b8066114713d50c3ac9740da9"
     end
 
     on_intel do
       url "https://github.com/maximlamanovskiy/agent-desk/releases/download/v#{version}/agent-desk-v#{version}-darwin-amd64.tar.gz"
-      sha256 "2fde8ea36858682407dfbf2ddd840b43e64196fe13a3b6ba9bedb41a2795a794"
+      sha256 "1cc91c5d2eec05a9844849383989dd840caf06dfddbd99ae5f378354a0b02da7"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/maximlamanovskiy/agent-desk/releases/download/v#{version}/agent-desk-v#{version}-linux-arm64.tar.gz"
-      sha256 "d1dd0675f4d8afc6ace45645af2d2b319a9e626d7d4788fad911a9d58f63405a"
+      sha256 "fa115cef40ef6ad72b79d24bbd69c22b518b86a54360f0d4659e575581b11537"
     end
 
     on_intel do
       url "https://github.com/maximlamanovskiy/agent-desk/releases/download/v#{version}/agent-desk-v#{version}-linux-amd64.tar.gz"
-      sha256 "db081c25a82ae9387549c8ae29f3e3bd2c33321cb33bb1647e5af376d385226b"
+      sha256 "a772a44bc5245dfe86e76862944ddd9c6849faa1ec5d0ffd2e3effd18d5e430d"
     end
   end
 
